@@ -6,12 +6,12 @@ reads the St. Louis Fed's [FRED API](https://fred.stlouisfed.org/docs/api/fred/)
 and puts the rate series it carries into a deployment's lake as rates, and
 four indices' daily levels as their publishers' figures, each against the
 reference record for it. It holds the `data` role, a data plugin.
-This is release 0.5.0. How to set it up and use it is in
+This is release 0.6.0. How to set it up and use it is in
 [docs/](docs/README.md); how a plugin like it is built is documented at
 [open-meridian.dev](https://open-meridian.dev).
 
-It is built on the SDK it pins, `open-meridian==0.37.1`, which declares
-contract 30 (each dataset's terms in words and how a gap in it is
+It is built on the SDK it pins, `open-meridian==0.38.0`, which declares
+contract 31 (from contract 30, each dataset's terms in words and how a gap in it is
 recovered); from contract v29 its work is one class for its role, registered with
 `meridian.run` (each role one class); its feed delay is reported (ruling
 518), and it records through the SDK's rates helpers
