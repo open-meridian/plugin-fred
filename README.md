@@ -99,7 +99,7 @@ one screen at 375, 582 and 1280 px, on its own and framed.
     make ci-local                                  # lint, tests, plugin check, image, e2e: the pre-push gate
     make preview SHOTS=<dir>                       # each page in a browser with the kit, at 375, 582 and 1280 px, on its own and framed
 
-`make e2e` runs it on core's plugin harness (core v27, a5da59a) beside a
+`make e2e` runs it on core's plugin harness (core v31, 31c7ce7) beside a
 reading plugin: with no key nothing asked or recorded; sample data and seven
 series kept current recorded, each against the `INS-` record its
 administrator's code resolves to on the harness's platform; both tools
